@@ -12,6 +12,11 @@
   > }
   > var progressBar = new ProgressBar(options);
   > ```
+  > with method chaining
+  > ```javascript
+  > var target = document.getElementById('Div ID');
+  > var progressBar = new ProgressBar(options).create(target).val(30).heigth(20).width(200);
+  > ///
   >  ###### Parameters  
   > * `options` <sub><sup>Object</sub></sup> 
   >   * `width` <sub><sup>Number</sub></sup> <sub>: 전체 바의 크기</sub>  
