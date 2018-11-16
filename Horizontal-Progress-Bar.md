@@ -2,7 +2,7 @@
  
 ### Constructor 
 #### ProgressBar(options)
-  > ProgressBar 객체를 생성한다.  
+  > ProgressBar 객체를 생성한다. (정해지지 않은 값은 default 값으로 처리)
   > ```javascript 
   > var options = {
   >  width: 200,
@@ -12,7 +12,7 @@
   > }
   > var progressBar = new ProgressBar(options);
   > ```
-  > with method chaining
+  > method chaining으로 객체 생성하기
   > ```javascript
   > var target = document.getElementById('Div ID');
   > var progressBar = new ProgressBar(options)
