@@ -16,11 +16,11 @@
   > ```javascript
   > var target = document.getElementById('Div ID');
   > var progressBar = new ProgressBar(options)
-                        .create(target)
-                        .val(30)
-                        .heigth(20)
-                        .width(200)
-                        .progressColor("#84cd99");
+  >                     .create(target)
+  >                     .val(30)
+  >                     .heigth(20)
+  >                     .width(200)
+  >                     .progressColor("#84cd99");
   > ```
   >  ###### Parameters  
   > * `options` <sub><sup>Object</sub></sup> 
